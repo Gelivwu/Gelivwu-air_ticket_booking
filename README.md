@@ -15,3 +15,6 @@ https://docs.google.com/spreadsheets/d/1J4QIUeHhkptj-0tuUKAVnj0g0KvDCbzMzML_bhsW
 Билеты (номер, цена, класс)
 Платежи (сумма, способ, статус)
 
+СТЭК:
+JS
+SQLite БД
